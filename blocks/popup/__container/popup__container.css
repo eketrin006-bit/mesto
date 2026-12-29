@@ -1,0 +1,5 @@
+.popup__container { position: relative; width: 100%; max-width: 430px; margin: auto; padding: 34px 36px 37px; box-sizing: border-box; border-radius: 10px; background: #fff; color: #000; }
+
+@media screen and (max-width: 650px) {
+  .popup__container { padding: 25px 22px; }
+}
