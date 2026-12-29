@@ -11,4 +11,4 @@
 HTML, CSS (Grid, Flexbox), JavaScript.
 
 ## Ссылка на GitHub Pages
-https://ВАШ_ЛОГИН.github.io/mesto/
+https://eketrin006-bit.github.io/mesto/
