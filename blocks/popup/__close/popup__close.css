@@ -1,0 +1,7 @@
+.popup__close { padding: 0; border: none; cursor: pointer; position: absolute; top: -40px; right: -40px; width: 32px; height: 32px; background: url(../../../images/close.svg) center / contain no-repeat; }
+
+.popup__close:hover { opacity: .6; }
+
+@media screen and (max-width: 650px) {
+  .popup__close { top: -36px; right: 0; width: 22px; height: 22px; }
+}

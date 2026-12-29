@@ -1,0 +1,7 @@
+.profile__edit-button { padding: 0; border: none; cursor: pointer; flex-shrink: 0; width: 24px; height: 24px; margin-left: 18px; background: url(../../../images/edit.svg) center / contain no-repeat; }
+
+.profile__edit-button:hover { opacity: .6; }
+
+@media screen and (max-width: 650px) {
+  .profile__edit-button { width: 18px; height: 18px; margin-left: 10px; }
+}
