@@ -1,0 +1,5 @@
+.header__logo { display: block; width: 142px; }
+
+@media screen and (max-width: 650px) {
+  .header__logo { width: 103px; }
+}
